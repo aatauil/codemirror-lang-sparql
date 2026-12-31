@@ -650,6 +650,8 @@ A_predicate {
 
   Keyword {
     $[_a-zA-Z\u00A1-\u00ff]+
+    | $[mM] $[dD] "5"
+    | $[sS] $[hH] $[aA] ("1" | "256" | "384" | "512")
   }
   
   IriRef {
